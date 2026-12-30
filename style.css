@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Elms+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*
+            setTimeout(() => {
+    popUpAcerto.close();
+    }, 3000)
+*/
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+:root {
+    --corNum1: #fff8ee;
+
+    --fonteNum01: "DM Mono";
+    --fonteNum02: "Elms Sans";
+}
+
+/*=== GERAL ===*/
+
+body {
+    background-color: var(--corNum1);
+}
+
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--fonteNum02);
+
+
+    margin: 30px 0px;
+}
+
+p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--fonteNum01);
+
+    margin-bottom: 30px;
+}
+
+.centralizacaoDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#espacoBtnInicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#btnInicio {
+    height: 40px;
+    width: 200px;
+    border-radius: 10px;
+    border: none;
+    background-color: #dcd9d1;
+    border: solid #adaba5 1px;
+
+    font-family: var(--fonteNum01);
+
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#btnInicio:hover{
+    background-color: #d3954e;
+    transform: scale(1.01); /* Aumenta levemente o tamanho */
+
+    border: solid #d57200 1px;
+
+}
+
+/*=== ESPACO DAS PERGUNTAS ===*/
+
+#espacoPerguntas {
+    width: 1000px;
+    height: auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: #3939391d 0px 0px 10px;
+}
+
+#espacoPerguntas h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--fonteNum02);
+
+
+    margin: 20px 0px;
+}
+
+#espacoPerguntas p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+    font-family: var(--fonteNum01);
+
+    margin-bottom: 0px;
+}
+
+/*=== ESPACO DOS BOTOES ===*/
+
+#espacoBotoes {
+    padding: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+}
+
+#espacoBotoes button{
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #dcd9d1;
+    border: solid #adaba5 1px;
+
+    font-family: var(--fonteNum01);
+
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#espacoBotoes button:hover{
+    background-color: #d3954e;
+    transform: scale(1.01); /* Aumenta levemente o tamanho */
+
+    border: solid #d57200 1px;
+
+}
+
+#espacoBotoes button:active{
+    background-color: #d57200;
+    transform: scale(1.04); /* Aumenta levemente o tamanho */
+
+    border: solid #d57200 1px;
+
+}
+
+#popUpGeral {
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+dialog {
+
+    opacity: 0;
+    transition: opacity 0.5s, display 0.5s allow-discrete, overlay 0.5s allow-discrete;
+  }
+
+  /* Estado aberto (visível) */
+  dialog[open] {
+    opacity: 1;
+  }
+
+  /* Ponto de partida da animação ao abrir */
+  @starting-style {
+    dialog[open] {
+      opacity: 0;
+    }
+  }
+
+#popUpAcerto {
+
+    margin: auto;
+    width: 200px;
+    border-radius: 15px;
+
+    border: solid #45800a 1px;
+    background-color: #aae76c ;
+    box-shadow: #004a131d 0px 0px 10px;
+    color: #45800a;
+    font-family: var(--fonteNum01);
+
+}
+
+#popUpAcerto h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: var(--fonteNum02);
+    margin: 10px 0px;
+
+}
+
+#popUpErro {
+    margin: auto;
+    width: 200px;
+    border-radius: 15px;
+
+    border: solid #800a0a 1px;
+    background-color: #e76c6c ;
+    box-shadow: #4a00001d 0px 0px 10px;
+    color: #800a0a;
+    font-family: var(--fonteNum01);
+
+}
+
+#popUpErro h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: var(--fonteNum02);
+    margin: 10px 0px;
+
+}
+
